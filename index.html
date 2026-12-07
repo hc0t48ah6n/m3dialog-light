@@ -524,9 +524,9 @@ modal("削除しますか？").then(r=>{
                     <li class="en-only"><strong>Vanilla JS:</strong> Pure JS, zero dependencies.</li>
                     <li class="ja-only"><strong>互換性:</strong> すべてのモダンブラウザに対応</li>
                     <li class="en-only"><strong>Compatibility:</strong> Compatible with all modern evergreen browsers.</li>
-                        <li class="ja-only"><strong>言語：</strong> このjavascriptで呼び出されるモーダルの言語は日本語で固定です。その他の言語を使用したい場合はより高度な機能を利用できる<a href="https://hc0t48ah6n.github.io/modal/#intro">M3dialg.js</a>をご利用ください</li>
+                        <li class="ja-only"><strong>言語：</strong> このjavascriptで呼び出されるモーダルの言語は日本語で固定です。その他の言語を使用したい場合はより高度な機能を利用できる<a href="https://hc0t48ah6n.github.io/modal/#intro">M3dialg.js</a>をご利用ください。 : 追記[2026.12.7]:また今後英語対応のm3dialog-lightもリリースする予定です。</li>
                     <li class="en-only">
-                        Language: The language of the modal called by<br> this javascript is <code>FIXED TO JAPANESE</code>. If you want to use other languages, please use <a href="https://hc0t48ah6n.github.io/modal/#intro">M3dialg.js</a>, which has more advanced functions.
+                        Language: The language of the modal called by<br> this javascript is <code>FIXED TO JAPANESE</code>. If you want to use other languages, please use <a href="https://hc0t48ah6n.github.io/modal/#intro">M3dialg.js</a>, which has more advanced functions. Postscript[12.7.2026]: We also plan to release an English version in the future! 
                     </li>
                 </ul>
             </div>
@@ -562,15 +562,15 @@ modal("削除しますか？").then(r=>{
     async function runDemo() {
         const lang = document.body.getAttribute('lang');
         const config = lang === 'ja' ? {
-            title: "デベロッパーツール有効",
+            title: "アニメーションデモ",
             message: "M3Dialog.js は非同期処理を簡単に扱えるツールです。アニメーションを確認してください。",
-            yesText: "了解",
-            noText: "閉じる"
+            yesText: "はい",
+            noText: "いいえ"
         } : {
-            title: "Demo Activated",
+            title: "Animation Demo",
             message: "M3Dialog.js provides a seamless way to handle async interactions. Experience the motion!",
-            yesText: "Got it",
-            noText: "Dismiss"
+            yesText: "はい",
+            noText: "いいえ"
         };
 
         if (typeof M3Dialog !== 'undefined') {
@@ -740,8 +740,8 @@ modal("削除しますか？").then(r=>{
             const result = await M3Dialog.show({
                 title: "イージングの修正",
                 message: "バウンス（跳ね返り）をなくし、目標のサイズへ滑らかに拡大して止まるように設定しました。",
-                yesText: "OK",
-                noText: "キャンセル"
+                yesText: "はい",
+                noText: "いいえ"
             });
             console.log("選択結果:", result);
         };
